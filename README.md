@@ -2,10 +2,12 @@
 
 A GoHighLevel automation: the moment a new contact is created in the CRM, Claude analyzes the contact's details and writes a lead-quality assessment directly onto the contact's record - fully automatic, no manual step required.
 
+**Status:** tested live on a real GoHighLevel trial account on 23 October 2026: one new contact fired the workflow and Claude scored it as low quality. The trial has since been cancelled, so the workflow now lives only as the written steps in `workflow-steps.md`. In that test the contact had a name and email only; richer fields (company, job title, notes) were not part of the live run.
+
 ## What it does
 
 1. **Trigger** - GoHighLevel's "Contact Created" workflow trigger fires the moment a new contact lands in the CRM.
-2. **AI step** - Claude, via GoHighLevel's native Claude integration, analyzes the contact's available fields (company, job title, source, any notes) and writes a short lead-quality assessment.
+2. **AI step** - Claude, via GoHighLevel's native Claude integration, analyzes whatever fields the contact has (in the live test: name and email only) and writes a short lead-quality assessment.
 3. **Output** - the assessment is written straight onto the contact's own CRM record, visible to anyone on the team without needing to check a separate tool.
 
 ## Tested the honest way
